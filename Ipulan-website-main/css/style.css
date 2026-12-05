@@ -163,16 +163,3 @@ section {
 .cart {
     background-color: #f7e8dc;
 }
-/* 
-display: flex;	Arranges elements in a row by default.
-display: block;	Places elements on separate lines.
-display: inline;	Places elements beside each other.
-display: inline-block;	Places elements beside each other while allowing width and height.
-display: grid;	Arranges elements in rows and columns.
-display: none;	Hides the element completely.
-
-flex-wrap: wrap;	Allows items to move to the next line.
-flex-wrap: nowrap;	Keeps items in one line (default).
-flex-wrap: wrap-reverse;	Allows wrapping in the reverse cross-axis direction.
-
-*/
