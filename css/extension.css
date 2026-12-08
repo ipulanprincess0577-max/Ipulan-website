@@ -1,4 +1,5 @@
 
+/* GENERAL PAGE SETTINGS */
 body {
     margin: 0;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
@@ -6,6 +7,7 @@ body {
     color: #493D35;
 }
 
+/* HEADER SECTION */
 header {
     background-color: #719B70;
     color: #FFF7E8;
@@ -13,16 +15,19 @@ header {
     padding: 40px 20px;
 }
 
+/* HEADER TITLE */
 header h1 {
     font-size: 35px;
     color: #FFF7E8;
     margin-bottom: 15px;
 }
 
+/* HEADER DESCRIPTION */
 header p {
     font-size: 17px;
 }
 
+/* HOME BUTTON */
 .home-link {
     display: block;
     width: fit-content;
@@ -36,17 +41,20 @@ header p {
     font-weight: bold;
 }
 
+/* HOME BUTTON HOVER EFFECT */
 .home-link:hover {
     background-color: #E96B65;
     color: #FFF7E8;
 }
 
+/* NAVIGATION BAR */
 nav {
     background-color: #FFF7E8;
     text-align: center;
     padding: 18px;
 }
 
+/* NAVIGATION LINKS */
 nav a {
     color: #493D35;
     text-decoration: none;
@@ -56,52 +64,60 @@ nav a {
     transition: 0.3s;
 }
 
+/* NAVIGATION HOVER EFFECT */
 nav a:hover {
     color: #E96B65;
 }
 
+/* NAVIGATION ACTIVE EFFECT */
 nav a:active {
     color: #719B70;
 }
 
+/* GENERAL COLLECTION SECTION */
 section {
     padding: 50px 40px;
     text-align: center;
 }
 
-
+/* TOTE BAG SECTION BACKGROUND */
 #totebags {
     background-color: #F7C9C5;
 }
 
+/* NOTEBOOK SECTION BACKGROUND */
 #notebooks {
     background-color: #FFF7E8;
 }
 
+/* SHIRT SECTION BACKGROUND */
 #shirts {
     background-color: #F7C9C5;
 }
 
+/* PHONE CASE SECTION BACKGROUND */
 #phonecases {
     background-color: #FFF7E8;
 }
 
+/* SLIPPER SECTION BACKGROUND */
 #slippers {
     background-color: #F7C9C5;
 }
 
-
+/* COLLECTION HEADINGS */
 section h2 {
     color: #E96B65;
     font-size: 28px;
     margin-bottom: 10px;
 }
 
+/* COLLECTION DESCRIPTIONS */
 section p {
     font-size: 17px;
 }
 
-
+/* PRODUCT GALLERY LAYOUT */
 .gallery {
     display: flex;
     justify-content: center;
@@ -110,7 +126,7 @@ section p {
     margin-top: 30px;
 }
 
-
+/* PRODUCT CARD DESIGN */
 .product {
     background-color: #FFF7E8;
     width: 220px;
@@ -121,12 +137,13 @@ section p {
     transition: 0.3s;
 }
 
-
+/* PRODUCT HOVER EFFECT */
 .product:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 15px rgba(73, 61, 53, 0.2);
 }
 
+/* PRODUCT IMAGES */
 .product img {
     width: 100%;
     height: 190px;
@@ -134,18 +151,21 @@ section p {
     border-radius: 8px;
 }
 
+/* PRODUCT NAMES */
 .product h3 {
     font-size: 17px;
     color: #719B70;
     margin: 12px 0;
 }
 
+/* PRODUCT PRICES */
 .product p {
     color: #E96B65;
     font-weight: bold;
     font-size: 18px;
 }
 
+/* FOOTER SECTION */
 footer {
     background-color: #493D35;
     color: #FFF7E8;
@@ -154,6 +174,7 @@ footer {
     margin-top: 0;
 }
 
+/* FOOTER PARAGRAPHS */
 footer p {
     margin: 5px;
 }

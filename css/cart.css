@@ -1,4 +1,5 @@
 
+/* GENERAL PAGE SETTINGS */
 body {
     margin: 0;
     font-family: Cambria, Georgia, serif;
@@ -6,6 +7,7 @@ body {
     color: #493D35;
 }
 
+/* HEADER SECTION */
 header {
     background-color: #719B70;
     color: #FFF7E8;
@@ -13,7 +15,7 @@ header {
     padding: 30px;
 }
 
-
+/* ORDER FORM CONTAINER */
 .order-container {
     background-color: #F7C9C5;
     width: 80%;
@@ -21,49 +23,56 @@ header {
     margin: 40px auto;
     padding: 30px;
     border-radius: 15px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
+/* ORDER FORM TITLE */
 h2 {
     color: #E96B65;
     text-align: center;
 }
 
+/* ORDER FORM DESCRIPTION */
 .order-container p {
     text-align: center;
 }
 
-
+/* FORM LAYOUT */
 form {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
+/* FORM LABELS */
 label {
     font-weight: bold;
 }
 
-input, select, textarea {
+/* INPUT FIELDS AND DROPDOWN */
+input,
+select,
+textarea {
     padding: 12px;
     border: 1px solid #719B70;
     border-radius: 6px;
     font-family: inherit;
 }
 
+/* DELIVERY ADDRESS TEXTAREA */
 textarea {
     height: 80px;
     resize: vertical;
 }
 
-
+/* TOTAL PRICE DISPLAY */
 .total {
     font-size: 20px;
     font-weight: bold;
     color: #E96B65;
 }
 
-
+/* ORDER BUTTONS */
 button {
     background-color: #719B70;
     color: white;
@@ -74,11 +83,12 @@ button {
     cursor: pointer;
 }
 
+/* BUTTON HOVER EFFECT */
 button:hover {
     background-color: #E96B65;
 }
 
-
+/* ORDER CONFIRMATION MESSAGE */
 #confirmation {
     text-align: center;
     color: #719B70;
@@ -86,7 +96,7 @@ button:hover {
     margin-top: 20px;
 }
 
-
+/* BACK TO HOME LINK */
 .back {
     display: block;
     text-align: center;
@@ -95,10 +105,12 @@ button:hover {
     text-decoration: none;
 }
 
+/* BACK LINK HOVER EFFECT */
 .back:hover {
     color: #E96B65;
 }
 
+/* FOOTER SECTION */
 footer {
     background-color: #493D35;
     color: #FFF7E8;
@@ -106,6 +118,7 @@ footer {
     padding: 15px;
 }
 
+/* RESPONSIVE DESIGN FOR MOBILE DEVICES */
 @media (max-width: 600px) {
     .order-container {
         width: 85%;

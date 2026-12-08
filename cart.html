@@ -1,17 +1,20 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- PAGE SETTINGS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Order Now | MELONICA</title>
 
+    <!-- CSS FILE -->
     <link rel="stylesheet" href="css/cart.css">
 </head>
 
 <body>
 
+    <!-- HEADER SECTION -->
     <header>
         <h1>MELONICA Café and Online Shop</h1>
         <p>Place Your Order Here!</p>
@@ -19,25 +22,36 @@
 
     <main>
 
+        <!-- CUSTOMER ORDER FORM SECTION -->
         <section class="order-container">
 
             <h2>Customer Order Form</h2>
-
             <p>Please fill out the information below.</p>
 
             <form id="orderForm">
 
+                <!-- CUSTOMER INFORMATION -->
                 <label for="customer">Full Name:</label>
-                <input type="text" id="customer"
-                       placeholder="Enter your full name" required>
+                <input
+                    type="text"
+                    id="customer"
+                    placeholder="Enter your full name"
+                    required
+                >
 
                 <label for="contact">Contact Number:</label>
-                <input type="tel" id="contact"
-                       placeholder="Enter your contact number" required>
+                <input
+                    type="tel"
+                    id="contact"
+                    placeholder="Enter your contact number"
+                    required
+                >
 
+                <!-- PRODUCT SELECTION -->
                 <label for="product">Select Product:</label>
 
                 <select id="product" required>
+
                     <option value="" data-price="0">Choose a product</option>
 
                     <!-- FRESH WATERMELON -->
@@ -106,42 +120,60 @@
 
                 </select>
 
+                <!-- PRODUCT QUANTITY -->
                 <label for="quantity">Quantity:</label>
-                <input type="number" id="quantity"
-                       min="1" value="1" required>
+                <input
+                    type="number"
+                    id="quantity"
+                    min="1"
+                    value="1"
+                    required
+                >
 
+                <!-- TOTAL PRICE DISPLAY -->
                 <p class="total">
                     Total Price: ₱<span id="total">0</span>
                 </p>
 
+                <!-- DELIVERY ADDRESS -->
                 <label for="address">Delivery Address:</label>
-                <textarea id="address"
-                          placeholder="Enter your address"
-                          required></textarea>
-                
+                <textarea
+                    id="address"
+                    placeholder="Enter your address"
+                    required
+                ></textarea>
 
+                <!-- ORDER BUTTONS -->
                 <button type="button" id="addToCart">Add to Cart</button>
                 <button type="submit">Place Order</button>
 
             </form>
 
+            <!-- SHOPPING CART DISPLAY -->
             <h3>My Cart</h3>
+
             <div id="cartItems"></div>
+
+            <!-- CART TOTAL AND MESSAGE -->
             <p id="cartTotal">Cart Total: ₱0</p>
             <p id="cartMessage"></p>
 
+            <!-- ORDER CONFIRMATION -->
             <div id="confirmation"></div>
 
+            <!-- BACK TO HOME LINK -->
             <a href="index.html" class="back">Back to Home</a>
 
         </section>
 
     </main>
 
+    <!-- FOOTER SECTION -->
     <footer>
         <p>&copy; 2026 MELONICA Café and Online Shop.</p>
     </footer>
 
+    <!-- JAVASCRIPT FILE -->
     <script src="js/scriptjv.js"></script>
 
 </body>
