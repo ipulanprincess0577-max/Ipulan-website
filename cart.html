@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Now | MELONICA</title>
+
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>MELONICA Café and Online Shop</h1>
+        <p>Place Your Order Here!</p>
+    </header>
+
+    <main>
+
+        <section class="order-container">
+
+            <h2>Customer Order Form</h2>
+
+            <p>Please fill out the information below.</p>
+
+            <form id="orderForm">
+
+                <label for="customer">Full Name:</label>
+                <input type="text" id="customer"
+                       placeholder="Enter your full name" required>
+
+                <label for="contact">Contact Number:</label>
+                <input type="tel" id="contact"
+                       placeholder="Enter your contact number" required>
+
+                <label for="product">Select Product:</label>
+
+                <select id="product" required>
+                    <option value="" data-price="0">Choose a product</option>
+
+                    <!-- FRESH WATERMELON -->
+                    <option value="Fresh Watermelon" data-price="120">Fresh Watermelon - ₱120</option>
+                    <option value="Watermelon Slices" data-price="80">Watermelon Slices - ₱80</option>
+                    <option value="Watermelon Cubes" data-price="100">Watermelon Cubes - ₱100</option>
+                    <option value="Mini Watermelon" data-price="90">Mini Watermelon - ₱90</option>
+
+                    <!-- WATERMELON SMOOTHIES -->
+                    <option value="Classic Watermelon" data-price="99">Classic Watermelon - ₱99</option>
+                    <option value="Strawberry Watermelon" data-price="120">Strawberry Watermelon - ₱120</option>
+                    <option value="Creamy Watermelon" data-price="110">Creamy Watermelon - ₱110</option>
+                    <option value="Minty Watermelon" data-price="115">Minty Watermelon - ₱115</option>
+
+                    <!-- WATERMELON CAKES -->
+                    <option value="Watermelon Cream Cake" data-price="150">Watermelon Cream Cake - ₱150</option>
+                    <option value="Watermelon Cheesecake" data-price="130">Watermelon Cheesecake - ₱130</option>
+                    <option value="Watermelon Birthday Cake" data-price="450">Watermelon Birthday Cake - ₱450</option>
+                    <option value="Watermelon Cake Slice" data-price="100">Watermelon Cake Slice - ₱100</option>
+
+                    <!-- OTHER WATERMELON TREATS -->
+                    <option value="Watermelon Popsicle" data-price="50">Watermelon Popsicle - ₱50</option>
+                    <option value="Watermelon Cupcake" data-price="65">Watermelon Cupcake - ₱65</option>
+                    <option value="Watermelon Donut" data-price="55">Watermelon Donut - ₱55</option>
+                    <option value="Watermelon Jelly" data-price="45">Watermelon Jelly - ₱45</option>
+
+                    <!-- TOTE BAGS -->
+                    <option value="Watermelon Tote Bag" data-price="150">Watermelon Tote Bag - ₱150</option>
+                    <option value="Pink Watermelon Tote" data-price="180">Pink Watermelon Tote - ₱180</option>
+                    <option value="Sweet Summer Tote Bag" data-price="199">Sweet Summer - ₱199</option>
+                    <option value="Melon Vibes Tote Bag" data-price="219">Melon Vibes - ₱219</option>
+                    <option value="Pink Splash Tote Bag" data-price="229">Pink Splash - ₱229</option>
+                    <option value="Fresh Slice Tote Bag" data-price="249">Fresh Slice - ₱249</option>
+
+                    <!-- NOTEBOOKS -->
+                    <option value="Watermelon Notebook" data-price="80">Watermelon Notebook - ₱80</option>
+                    <option value="Mini Watermelon Journal" data-price="100">Mini Watermelon Journal - ₱100</option>
+                    <option value="Melon Notes" data-price="89">Melon Notes - ₱89</option>
+                    <option value="Summer Pages" data-price="99">Summer Pages - ₱99</option>
+                    <option value="Sweet Doodles" data-price="109">Sweet Doodles - ₱109</option>
+                    <option value="Watermelon Dreams" data-price="119">Watermelon Dreams - ₱119</option>
+
+                    <!-- SHIRTS -->
+                    <option value="Watermelon Printed Shirt" data-price="250">Watermelon Printed Shirt - ₱250</option>
+                    <option value="Summer Watermelon Shirt" data-price="280">Summer Watermelon Shirt - ₱280</option>
+                    <option value="Melon Lover Shirt" data-price="299">Melon Lover - ₱299</option>
+                    <option value="Summer Mood Shirt" data-price="329">Summer Mood - ₱329</option>
+                    <option value="Sweet Slice Shirt" data-price="349">Sweet Slice - ₱349</option>
+                    <option value="Pink Melon Shirt" data-price="359">Pink Melon - ₱359</option>
+
+                    <!-- SLIPPERS -->
+                    <option value="Watermelon Slippers" data-price="120">Watermelon Slippers - ₱120</option>
+                    <option value="Pink Summer Slippers" data-price="150">Pink Summer Slippers - ₱150</option>
+                    <option value="Melon Walk Slippers" data-price="199">Melon Walk - ₱199</option>
+                    <option value="Sweet Steps Slippers" data-price="219">Sweet Steps - ₱219</option>
+                    <option value="Pink Summer Slippers Style 3" data-price="229">Pink Summer - ₱229</option>
+                    <option value="Fresh Feet Slippers" data-price="249">Fresh Feet - ₱249</option>
+
+                    <!-- PHONE CASES -->
+                    <option value="Watermelon Phone Case" data-price="180">Watermelon Phone Case - ₱180</option>
+                    <option value="Pink Watermelon Case" data-price="200">Pink Watermelon Case - ₱200</option>
+                    <option value="Melon Pop Phone Case" data-price="149">Melon Pop - ₱149</option>
+                    <option value="Pink Seeds Phone Case" data-price="159">Pink Seeds - ₱159</option>
+                    <option value="Fresh Fruit Phone Case" data-price="169">Fresh Fruit - ₱169</option>
+                    <option value="Summer Crush Phone Case" data-price="179">Summer Crush - ₱179</option>
+
+                </select>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity"
+                       min="1" value="1" required>
+
+                <p class="total">
+                    Total Price: ₱<span id="total">0</span>
+                </p>
+
+                <label for="address">Delivery Address:</label>
+                <textarea id="address"
+                          placeholder="Enter your address"
+                          required></textarea>
+                
+
+                <button type="button" id="addToCart">Add to Cart</button>
+                <button type="submit">Place Order</button>
+
+            </form>
+
+            <h3>My Cart</h3>
+            <div id="cartItems"></div>
+            <p id="cartTotal">Cart Total: ₱0</p>
+            <p id="cartMessage"></p>
+
+            <div id="confirmation"></div>
+
+            <a href="index.html" class="back">Back to Home</a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MELONICA Café and Online Shop.</p>
+    </footer>
+
+    <script src="js/scriptjv.js"></script>
+
+</body>
+</html>
