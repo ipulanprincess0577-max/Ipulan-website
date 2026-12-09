@@ -194,3 +194,43 @@ footer {
     text-align: center;
     padding: 1px;
 }
+/* GENERAL RESPONSIVE SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* MOBILE SCREEN */
+@media screen and (max-width: 768px) {
+
+    header,
+    main,
+    section,
+    footer {
+        max-width: 100%;
+    }
+
+    .header {
+        width: 100%;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
